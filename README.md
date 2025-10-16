@@ -1,7 +1,7 @@
 ## Hello everyone, I'm Alfonsus! 👋
 
 ### 🔭 About me
-A CSE Student @CUHK-SZ 📚 having passion in machine learning, deep learning, AI, web development, and data analysis 💻. I aspire to be a full-stack developer in web or AI projects. I have experience building apps using several tech stacks including React, NodeJS, VueJS, and Django. 
+A Computer Science Master's student @Tsinghua University. Previously pursued undergrads @CUHK-SZ 📚 having passion in machine learning, deep learning, AI, web development, and data analysis 💻. 
 
 
 ### 💻 Tools/Technologies
