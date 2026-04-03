@@ -1,4 +1,4 @@
-## Hello everyone, I'm Alfonsus! 👋
+## Hello everyone, I'm Alfonsus Rendy! 👋
 
 ### 🔭 About me
 A Computer Science Master's student @Tsinghua University. Previously pursued undergrads @CUHK-SZ 📚 having passion in machine learning, deep learning, AI, web development, and data analysis 💻. 
