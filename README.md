@@ -1,7 +1,7 @@
 ## Hello everyone, I'm Alfonsus Rendy! 👋
 
 ### 🔭 About me
-A Computer Science Master's student @Tsinghua University. Previously pursued undergrads @CUHK-SZ 📚 having passion in machine learning, deep learning, AI, web development, and data analysis 💻. 
+A Computer Science Master's student @Tsinghua University. Previously undergrad @CUHK-SZ 📚 having passion in AI and robotics 💻. Currently doing research in generative models, RL, and agents.
 
 
 ### 💻 Tools/Technologies
